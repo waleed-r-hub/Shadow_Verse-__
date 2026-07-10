@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakura Reels — One Piece</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-category="One Piece">
+
+<div class="bg-glow"></div>
+<div class="stars" id="stars"></div>
+<div class="petals" id="petals"></div>
+
+<header>
+  <nav>
+    <div class="logo"><span class="logo-petal">🌸</span>Sakura Reels</div>
+    <div class="search-box">
+      🔍 <input type="text" placeholder="ابحث عن فيديو...">
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html#library">المكتبة</a></li>
+      <li><a href="index.html#upload">إضافة فيديو</a></li>
+    </ul>
+    <a href="index.html#upload" class="btn btn-primary">ارفع فيديو</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">🌸 <b> One Piece</b></div>
+      <h1> انمي <span class="grad">One Piece</span></h1>
+      <p>مونتاجات ومقاطع معدّلة بلمستك الخاصة.</p>
+      <div class="chips">
+        <a class="chip" href="index.html">الكل</a>
+        <a class="chip" href="Solo Leveling .html">Solo Leveling</a>
+        <a class="chip" href="Jujutsu Kaisen .html">Jujutsu Kaisen</a>
+        <a class="chip" href="Hunter_X_Hunter .html">Hunter_X_Hunter </a>
+        <a class="chip" href="One Piece .html">One Piece</a>
+        <a class="chip" href="narotu .html">narotu </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="wrap">
+    <div class="section-head reveal">
+      <h2>انمي One Piece</h2>
+      <span id="videoCount"></span>
+    </div>
+
+    <div class="video-grid" id="videoGrid"></div>
+
+    <div class="upload-note reveal" id="upload">
+      <h3>🎬 دي أماكن جاهزة لصورك وفيديوهاتك</h3>
+      <p>
+        كل كارت هنا بيقرأ بياناته من ملف <code>data.js</code>. حط صورة الغلاف داخل فولدر
+        <code>images/</code> وفيديو الشغل داخل فولدر <code>videos/</code> بنفس الاسم المكتوب
+        في الكارت (زي <code>images/1.jpg</code> و <code>videos/1.mp4</code>) وهيظهروا تلقائيًا
+        بدل placeholder "حط صورتك هنا".
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Sakura Reels</span>
+    <span>تصميم مستوحى من الأنمي — الصور كلها أصلية وغير محمية بحقوق نشر</span>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-head">
+      <h3 id="modalTitle">عنوان الفيديو</h3>
+      <div class="modal-close" id="modalClose">✕</div>
+    </div>
+    <video id="modalVideo" controls>
+      <source src="" type="video/mp4">
+      متصفحك لا يدعم عرض الفيديو.
+    </video>
+    <div class="modal-desc" id="modalDesc">وصف الفيديو هيظهر هنا.</div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
